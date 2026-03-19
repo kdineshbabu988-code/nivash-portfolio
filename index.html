@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nivash K | UI/UX & Graphic Designer</title>
+    <meta name="description" content="Portfolio of Nivash K, UI/UX Designer & Graphic Designer specializing in Brand Identity and App Design.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Background Effects -->
+    <div class="bg-glow glow-purple"></div>
+    <div class="bg-glow glow-blue"></div>
+    <div class="bg-glow glow-orange"></div>
+
+    <!-- Navigation -->
+    <header class="glass-nav">
+        <a href="#" class="logo">NK<span>.</span></a>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Work</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <a href="#contact" class="btn btn-primary nav-btn">Hire Me</a>
+        <div class="menu-icon"><i class='bx bx-menu'></i></div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <span class="badge glass-badge">UI/UX & Graphic Designer</span>
+                <h1 class="hero-title">Designing Experiences That <span class="gradient-text">Speak</span></h1>
+                <p class="hero-subtitle">I'm Nivash K, a specialist in Brand Identity, App Design, and creating visually stunning digital experiences.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Portfolio <i class='bx bx-right-arrow-alt'></i></a>
+                    <a href="#contact" class="btn btn-secondary glass-btn">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="glass-card visual-card float-anim-1">
+                    <i class='bx bxs-palette'></i>
+                    <span>Brand Identity</span>
+                </div>
+                <div class="glass-card visual-card float-anim-2">
+                    <i class='bx bxl-figma'></i>
+                    <span>UI/UX Design</span>
+                </div>
+                <!-- Abstract glowing sphere -->
+                <div class="hero-sphere"></div>
+            </div>
+        </section>
+
+        <!-- 2. About Me -->
+        <section id="about" class="about section-padding">
+            <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+            <div class="about-grid">
+                <div class="glass-card about-card about-text">
+                    <h3>Hello, I am Nivash K</h3>
+                    <p>I am a passionate UI/UX and Graphic Designer focused on building modern, user-centric interfaces and strong brand identities. I thrive on bringing creative ideas to life through poster design, logo creation, and comprehensive app designs.</p>
+                    <a href="#" class="btn btn-outline glass-btn">Download Resume <i class='bx bx-download'></i></a>
+                </div>
+                
+                <!-- 3. Skills -->
+                <div class="glass-card about-card skills-card">
+                    <h3>Core Skills</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span>UI/UX Design</span>
+                            <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Brand Identity</span>
+                            <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Logo Design</span>
+                            <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Poster Design</span>
+                            <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Tools Section -->
+                <div class="glass-card about-card tools-card">
+                    <h3>My Arsenal</h3>
+                    <div class="tools-grid">
+                        <div class="tool-item glass-panel tooltip" data-tooltip="Figma">
+                            <i class='bx bxl-figma' style="color: #F24E1E;"></i>
+                        </div>
+                        <div class="tool-item glass-panel tooltip" data-tooltip="Adobe Illustrator">
+                            <i class='bx bxl-adobe' style="color: #FF9A00;"></i>
+                        </div>
+                        <div class="tool-item glass-panel tooltip" data-tooltip="Photoshop">
+                            <i class='bx bxl-adobe' style="color: #31A8FF;"></i>
+                        </div>
+                        <div class="tool-item glass-panel tooltip" data-tooltip="Adobe XD">
+                            <i class='bx bxl-adobe' style="color: #FF61F6;"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5 & 6. Projects & Portfolio Gallery -->
+        <section id="projects" class="projects section-padding">
+            <h2 class="section-title">Selected <span class="gradient-text">Works</span></h2>
+            
+            <div class="project-filters">
+                <button class="filter-btn active glass-btn" data-filter="all">All</button>
+                <button class="filter-btn glass-btn" data-filter="uiux">UI/UX Apps</button>
+                <button class="filter-btn glass-btn" data-filter="brand">Brand Identity</button>
+                <button class="filter-btn glass-btn" data-filter="poster">Posters</button>
+                <button class="filter-btn glass-btn" data-filter="logo">Logos</button>
+            </div>
+
+            <!-- Upload placeholder info -->
+            <div class="upload-info">
+                <p><i>* Dynamic gallery. Replace placeholder images with your actual works.</i></p>
+            </div>
+
+            <div class="portfolio-gallery list-layout" id="portfolio-gallery">
+                <!-- Project 1 -->
+                <div class="project-card glass-card" data-category="uiux">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1618761714954-0b8cd0026356?auto=format&fit=crop&q=80&w=800" alt="UI Design" class="project-img">
+                        <div class="project-overlay">
+                            <button class="view-btn"><i class='bx bx-search-alt-2'></i></button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-cat">UI/UX App</span>
+                        <h3 class="project-title">Fintech Dashboard</h3>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card" data-category="brand">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&q=80&w=800" alt="Brand Identity" class="project-img">
+                        <div class="project-overlay">
+                            <button class="view-btn"><i class='bx bx-search-alt-2'></i></button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-cat">Brand Identity</span>
+                        <h3 class="project-title">Aura Rebranding</h3>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card" data-category="poster">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1574169208507-843761448b26?auto=format&fit=crop&q=80&w=800" alt="Poster Design" class="project-img">
+                        <div class="project-overlay">
+                            <button class="view-btn"><i class='bx bx-search-alt-2'></i></button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-cat">Poster</span>
+                        <h3 class="project-title">Neon Cyber Night</h3>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass-card" data-category="logo">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&q=80&w=800" alt="Logo Design" class="project-img">
+                        <div class="project-overlay">
+                            <button class="view-btn"><i class='bx bx-search-alt-2'></i></button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-cat">Logo</span>
+                        <h3 class="project-title">NexGen Tech Logo</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Why Choose Me -->
+        <section id="why-me" class="why-me section-padding">
+            <h2 class="section-title">Why <span class="gradient-text">Choose Me</span></h2>
+            <div class="why-grid">
+                <div class="glass-card feature-card">
+                    <div class="feature-icon"><i class='bx bx-bulb'></i></div>
+                    <h3>Creative Thinking</h3>
+                    <p>Out-of-the-box ideas that blend aesthetics with functionality to solve problems visually.</p>
+                </div>
+                <div class="glass-card feature-card">
+                    <div class="feature-icon"><i class='bx bx-target-lock'></i></div>
+                    <h3>Attention to Detail</h3>
+                    <p>Every pixel matters. Precise alignments, thoughtful typography, and perfect color harmonies.</p>
+                </div>
+                <div class="glass-card feature-card">
+                    <div class="feature-icon"><i class='bx bx-trending-up'></i></div>
+                    <h3>Modern Trends</h3>
+                    <p>Staying ahead of the curve with contemporary design patterns like Glassmorphism and dark UI.</p>
+                </div>
+                <div class="glass-card feature-card">
+                    <div class="feature-icon"><i class='bx bx-rocket'></i></div>
+                    <h3>Fast Learner</h3>
+                    <p>Highly adaptable to new tools, feedback, and methodologies to deliver exceptional results rapidly.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Contact Section -->
+        <section id="contact" class="contact section-padding">
+            <h2 class="section-title">Let's <span class="gradient-text">Talk</span></h2>
+            <div class="contact-wrapper glass-card">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>Have an exciting project in mind or want to collaborate? I'd love to hear from you!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="c-icon glass-panel"><i class='bx bx-envelope'></i></div>
+                            <div>
+                                <span>Email</span>
+                                <a href="mailto:nivashdinesh66@gmail.com">nivashdinesh66@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="c-icon glass-panel"><i class='bx bx-phone'></i></div>
+                            <div>
+                                <span>Phone</span>
+                                <a href="tel:8489318280">8489318280</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" class="glass-input" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" class="glass-input" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" class="glass-input" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Send Message <i class='bx bx-send'></i></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- 9. Footer -->
+    <footer class="glass-footer">
+        <div class="footer-content">
+            <div class="footer-logo">NK<span>.</span></div>
+            <p>&copy; 2026 Nivash K. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon glass-panel"><i class='bx bxl-behance'></i></a>
+                <a href="#" class="social-icon glass-panel"><i class='bx bxl-dribbble'></i></a>
+                <a href="#" class="social-icon glass-panel"><i class='bx bxl-linkedin'></i></a>
+                <a href="#" class="social-icon glass-panel"><i class='bx bxl-instagram'></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Image Modal -->
+    <div class="modal" id="image-modal">
+        <div class="modal-content glass-card">
+            <span class="close-modal">&times;</span>
+            <img src="" alt="Preview" class="modal-img" id="modal-img">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
